@@ -1,0 +1,10 @@
+[
+  {
+    "video": "toothbrush_01_shorts.mp4",
+    "error": "Command '['C:\\\\Users\\\\eh0245\\\\AppData\\\\Local\\\\Python\\\\pythoncore-3.14-64\\\\python.exe', '-m', 'yt_dlp', '-f', 'mp4[height<=720]/best[height<=720]', '-o', 'C:\\\\Users\\\\eh0245\\\\RYOKI\\\\01_プロジェクト\\\\E_アース製薬\\\\video_test\\\\videos\\\\toothbrush_01_shorts.mp4', '--no-playlist', 'https://www.youtube.com/shorts/G65_QVwXquY']' returned non-zero exit status 1."
+  },
+  {
+    "video": "toothbrush_02_tutorial.mp4",
+    "error": "Command '['C:\\\\Users\\\\eh0245\\\\AppData\\\\Local\\\\Python\\\\pythoncore-3.14-64\\\\python.exe', '-m', 'yt_dlp', '-f', 'mp4[height<=720]/best[height<=720]', '-o', 'C:\\\\Users\\\\eh0245\\\\RYOKI\\\\01_プロジェクト\\\\E_アース製薬\\\\video_test\\\\videos\\\\toothbrush_02_tutorial.mp4', '--no-playlist', 'https://www.youtube.com/watch?v=r_JR86pTumM']' returned non-zero exit status 1."
+  }
+]
